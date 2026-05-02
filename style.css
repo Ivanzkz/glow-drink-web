@@ -1,0 +1,47 @@
+
+
+/* Esto cambia el fondo de toda la página */
+body {
+    background-color: #1e1e1e; /* Un gris oscuro tipo VS Code */
+    color: white;              /* Texto blanco */
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    margin: 0;
+    flex-direction: column; /* Esto pone los elementos en fila vertical */
+}
+}
+
+/* Esto le da estilo al título h1 */
+h1 {
+    color: #00d1ff;           /* Un azul neón */
+    border: 2px solid #00d1ff;
+    padding: 20px;
+    border-radius: 10px;
+    text-transform: uppercase;
+    letter-spacing: 5px;
+}
+
+/* Estilo base del botón */
+.mi-boton {
+    background-color: transparent;
+    color: #00d1ff;
+    border: 2px solid #00d1ff;
+    padding: 15px 30px;
+    font-size: 18px;
+    font-weight: bold;
+    cursor: pointer;
+    border-radius: 5px;
+    transition: all 0.3s ease; /* Esto hace que el cambio sea suave, no de golpe */
+    margin-top: 20px;
+}
+
+/* Efecto cuando pasas el mouse por encima */
+.mi-boton:hover {
+    background-color: #00d1ff;
+    color: #1e1e1e;
+    box-shadow: 0 0 20px #00d1ff; /* Un brillo tipo neón */
+    transform: scale(1.1); /* Hace que el botón crezca un poquito */
+}
