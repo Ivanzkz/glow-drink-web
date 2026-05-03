@@ -1,65 +1,78 @@
 
-
-/* Esto cambia el fondo de toda la página */
 body {
-    background-color: #1e1e1e; /* Un gris oscuro tipo VS Code */
-    color: white;              /* Texto blanco */
-    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
-    display: flex;
-    justify-content: center;
-    align-items: center;
-    height: 100vh;
+    background-color: #0f0f0f;
+    color: white;
+    font-family: 'Segoe UI', sans-serif;
     margin: 0;
-    flex-direction: column; /* Esto pone los elementos en fila vertical */
-}
-}
-
-/* Esto le da estilo al título h1 */
-h1 {
-    color: #00d1ff;           /* Un azul neón */
-    border: 2px solid #00d1ff;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
     padding: 20px;
-    border-radius: 10px;
-    text-transform: uppercase;
-    letter-spacing: 5px;
 }
 
-/* Estilo base del botón */
-.mi-boton {
-    background-color: transparent;
+header {
+    text-align: center;
+    margin-bottom: 40px;
+}
+
+h1 {
     color: #00d1ff;
-    border: 2px solid #00d1ff;
-    padding: 15px 30px;
-    font-size: 18px;
+    text-shadow: 0 0 10px #00d1ff;
+    letter-spacing: 3px;
+}
+
+/* Contenedor de cartas */
+.contenedor-cartas {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 20px;
+    width: 100%;
+    max-width: 1000px;
+}
+
+/* Estilo de cada carta */
+.carta {
+    background: #1a1a1a;
+    border: 1px solid #333;
+    padding: 20px;
+    border-radius: 15px;
+    text-align: center;
+    transition: transform 0.3s ease, border-color 0.3s ease;
+}
+
+.carta:hover {
+    transform: translateY(-10px);
+    border-color: #00d1ff;
+    box-shadow: 0 5px 15px rgba(0, 209, 255, 0.2);
+}
+
+.emoji-trago {
+    font-size: 50px;
+    margin-bottom: 10px;
+}
+
+.precio {
+    display: block;
+    margin-top: 15px;
     font-weight: bold;
-    cursor: pointer;
-    border-radius: 5px;
-    transition: all 0.3s ease; /* Esto hace que el cambio sea suave, no de golpe */
-    margin-top: 20px;
+    color: #39ff14; /* Verde neón para el precio */
+    font-size: 1.2rem;
 }
 
-/* Efecto cuando pasas el mouse por encima */
-.mi-boton:hover {
-    background-color: #00d1ff;
-    color: #1e1e1e;
-    box-shadow: 0 0 20px #00d1ff; /* Un brillo tipo neón */
-    transform: scale(1.1); /* Hace que el botón crezca un poquito */
+/* Botón WhatsApp */
+.btn-whatsapp {
+    margin-top: 40px;
+    background-color: #25d366;
+    color: white;
+    padding: 15px 30px;
+    border-radius: 50px;
+    text-decoration: none;
+    font-weight: bold;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.3);
+    transition: 0.3s;
 }
 
-
-/* --- Reglas para Celulares (Pantallas de menos de 600px) --- */
-@media (max-width: 600px) {
-    h1 {
-        font-size: 1.5rem;    /* Achicamos el título para que no se corte */
-        letter-spacing: 2px;  /* Reducimos el espacio entre letras */
-        padding: 15px;        /* Menos relleno para ganar espacio */
-        text-align: center;
-    }
-
-    .mi-boton {
-        width: 80%;           /* El botón se hace más ancho para que sea fácil de tocar con el pulgar */
-        padding: 20px;        /* Más área de toque */
-        font-size: 1.2rem;
-    }
+.btn-whatsapp:hover {
+    background-color: #128c7e;
+    transform: scale(1.05);
 }
-
