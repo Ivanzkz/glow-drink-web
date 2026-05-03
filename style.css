@@ -45,3 +45,21 @@ h1 {
     box-shadow: 0 0 20px #00d1ff; /* Un brillo tipo neón */
     transform: scale(1.1); /* Hace que el botón crezca un poquito */
 }
+
+
+/* --- Reglas para Celulares (Pantallas de menos de 600px) --- */
+@media (max-width: 600px) {
+    h1 {
+        font-size: 1.5rem;    /* Achicamos el título para que no se corte */
+        letter-spacing: 2px;  /* Reducimos el espacio entre letras */
+        padding: 15px;        /* Menos relleno para ganar espacio */
+        text-align: center;
+    }
+
+    .mi-boton {
+        width: 80%;           /* El botón se hace más ancho para que sea fácil de tocar con el pulgar */
+        padding: 20px;        /* Más área de toque */
+        font-size: 1.2rem;
+    }
+}
+
